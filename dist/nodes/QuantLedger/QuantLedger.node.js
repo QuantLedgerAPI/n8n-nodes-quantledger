@@ -15,7 +15,7 @@ class QuantLedger {
       group: ['transform'],
       version: 1,
       subtitle: '={{$parameter["operation"]}}',
-      description: 'Deterministic 73-engine GAAP, IRC corporate tax, 409A, US KYB/OFAC, SEC Form D, DOL Form 5500 & SEC 10-K API',
+      description: 'Deterministic 167-engine GAAP, IRC corporate tax, 409A, US KYB/OFAC, SEC Form D, DOL Form 5500 & SEC 10-K API',
       defaults: { name: 'QuantLedger' },
       inputs: ['main'],
       outputs: ['main'],

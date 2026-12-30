@@ -1,10 +1,10 @@
 # n8n-nodes-quantledger
 
-Official **QuantLedger** community node for **n8n** workflow automation (`v2.9.5`).
+Official **QuantLedger** community node for **n8n** workflow automation (`v3.0.1`).
 
-Connects n8n pipelines directly to **73 deterministic pure-Python & NumPy CPA, FASB GAAP, IRC Corporate Tax, 409A Valuation, M&A QoE, GovCon DCAA, Commercial Real Estate, and Credit solvers (292 statutory laws across 57 US jurisdictions)** plus live federal compliance & B2B lead screeners:
+Connects n8n pipelines directly to **167 deterministic pure-Python & NumPy CPA, FASB GAAP, IRC Corporate Tax, 409A Valuation, M&A QoE, GovCon DCAA, Commercial Real Estate, and Credit solvers (668 statutory laws across 57 US jurisdictions)** plus live federal compliance & B2B lead screeners:
 
-1. **Execute 73-Engine GAAP / Tax / DCAA Solver (`BI-01`–`BI-73`):** `ASC 842` Lease Liability & CAM, `ASC 606` SaaS NDR, `ASC 326` CECL, `IRC § 409A` Safe-Harbor Valuation, `IRC § 382` NOL, `Form 6765` R&D Tax Credit, `DCAA` Indirect Rate Wrap, and `QoE` EBITDA bridges.
+1. **Execute 167-Engine GAAP / Tax / DCAA Solver (`BI-01`–`BI-167`):** `ASC 842` Lease Liability & CAM, `ASC 606` SaaS NDR, `ASC 326` CECL, `IRC § 409A` Safe-Harbor Valuation, `IRC § 382` NOL, `Form 6765` R&D Tax Credit, `DCAA` Indirect Rate Wrap, and `QoE` EBITDA bridges.
 2. **Batch Screen US KYB, OFAC Sanctions, Commerce BIS & HHS OIG Exclusions:** Screen counterparty lists across `138,000+` live federal watchlist records + `31 CFR § 501.801` OFAC 50%-Rule beneficial ownership + SEC EDGAR CIK.
 3. **Pull Live SEC Form D Startup Fundraising & 409A Leads:** Stream newly funded operating companies directly into HubSpot, Salesforce, Slack, or Google Sheets with CEO/CFO signer name, phone, closed dollars, `IRC § 409A` material financing flags, and `IRC § 1202` QSBS status.
 4. **Screen DOL Form 5500 CPA Audit & ERISA § 408(b)(2) Fee Leads:** Query `121,000+` official U.S. DOL EFAST2 retirement plans for `80–120` participant first-time CPA audit leads, missing audit opinions, excess recordkeeping fees, and Line `4a` late deferrals.

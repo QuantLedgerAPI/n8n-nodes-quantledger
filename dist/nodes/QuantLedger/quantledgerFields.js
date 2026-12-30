@@ -9,15 +9,15 @@ const QUANTLEDGER_PROPERTIES = [
     default: 'executeMathEngine',
     options: [
       {
-        name: 'Execute 73-Engine GAAP, Tax, 409A or DCAA Solver',
+        name: 'Execute 167-Engine GAAP, Tax, 409A or DCAA Solver',
         value: 'executeMathEngine',
-        description: 'Run any deterministic accounting, IRC corporate tax, QoE, DCAA, CRE or credit engine (BI-01..BI-73)',
+        description: 'Run any deterministic accounting, IRC corporate tax, QoE, DCAA, CRE or credit engine (BI-01..BI-167)',
         action: 'Execute GAAP, tax, 409A or DCAA math engine',
       },
       {
         name: 'Bridge QuickBooks, Xero or NetSuite Trial Balance to Solver',
         value: 'bridgeTrialBalance',
-        description: 'Verify Debits == Credits on raw QuickBooks/Xero CSV or JSON and map Chart of Accounts into any BI-01..BI-73 solver',
+        description: 'Verify Debits == Credits on raw QuickBooks/Xero CSV or JSON and map Chart of Accounts into any BI-01..BI-167 solver',
         action: 'Bridge QuickBooks or Xero trial balance to solver',
       },
       {
@@ -53,7 +53,7 @@ const QUANTLEDGER_PROPERTIES = [
     ],
   },
   {
-    displayName: 'Engine Code (BI-01 to BI-73)',
+    displayName: 'Engine Code (BI-01 to BI-167)',
     name: 'engineCode',
     type: 'string',
     default: 'BI-17',
@@ -157,7 +157,7 @@ const QUANTLEDGER_PROPERTIES = [
     default: 'ENGINE',
     displayOptions: { show: { operation: ['spreadsheetSpill'] } },
     options: [
-      { name: '73-Engine GAAP / Tax Solver', value: 'ENGINE' },
+      { name: '167-Engine GAAP / Tax Solver', value: 'ENGINE' },
       { name: 'US KYB & OFAC Sanctions Table', value: 'KYB' },
       { name: 'Live SEC Form D Leads Table', value: 'FORM_D' },
       { name: 'DOL Form 5500 CPA Audit Table', value: 'FORM_5500' },
